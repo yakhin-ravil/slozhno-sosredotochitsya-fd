@@ -79,7 +79,7 @@
 .header__theme-menu-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 6px;
 }
 
 .header__theme-menu-button {
@@ -370,6 +370,10 @@
 
   .header__theme-menu {
     margin-block-start: 98px;
+  }
+
+  .header__theme-menu-list {
+    gap: 10px;
   }
 
   .header__theme-menu-button {
