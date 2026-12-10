@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "description": "https://github.com/yakhin-ravil/slozhno-sosredotochitsya-fd",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "check": "prettier --check './**/*.{html,css,js}'",
+    "format": "prettier --write './**/*.{html,css,js}'",
+    "lint": "stylelint \"**/*.css\"",
+    "lintfix": "stylelint \"**/*.css\" --fix",
+    "checkAll": "npm run check && npm run lint",
+    "fixAll": "npm run format && npm run lintfix"
+  },
+  "dependencies": {
+    "prettier": "^3.9.10",
+    "stylelint": "^17.16.0"
+  },
+  "name": "slozhno-sosredotochitsya-fd",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yakhin-ravil/slozhno-sosredotochitsya-fd.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/yakhin-ravil/slozhno-sosredotochitsya-fd/issues"
+  },
+  "homepage": "https://github.com/yakhin-ravil/slozhno-sosredotochitsya-fd#readme"
+}
