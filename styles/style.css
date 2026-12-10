@@ -2,6 +2,7 @@
 
 .page {
   padding: 10px 10px 0;
+  margin: 0 auto;
   background-color: var(--bg-color);
   background-image: var(--bg-image);
   background-repeat: no-repeat;
@@ -358,12 +359,21 @@
 
   /* Блок "Header" */
 
+  .decorated-zone::after {
+    inset-block-end: 40px;
+    inset-inline-start: 0;
+  }
+
   .header__rec-caption {
     inset-block-start: 1px;
   }
 
   .header__theme-menu {
     margin-block-start: 98px;
+  }
+
+  .header__theme-menu-button {
+    padding: 3px 13px;
   }
 
   .header__title {
