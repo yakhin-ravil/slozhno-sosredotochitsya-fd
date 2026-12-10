@@ -79,13 +79,13 @@
 .header__theme-menu-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 9px;
 }
 
 .header__theme-menu-button {
   display: inline-block;
   border: none;
-  padding: 5px 13px;
+  padding: 4px 13px;
   color: var(--color-tab-buttons);
   line-height: 1;
   text-transform: lowercase;
